@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Latihan Kaigo</title>
+<meta name="claude:search" content="Aplikasi latihan soal ujian SSW (Tokutei Ginou) bidang kaigo atau perawat lansia dalam bahasa Indonesia. Pengguna menjawab soal pilihan ganda, membaca pembahasan dan istilah Jepang, mengulang yang salah, dan mencoba simulasi berwaktu. Tampil biru nila dengan lingkaran merah khas penilaian guru Jepang. Nama lain: bank soal kaigo, tryout SSW, kuis tokutei ginou.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Latihan soal ujian SSW kaigo (Tokutei Ginou perawat lansia) gratis dalam bahasa Indonesia, dengan pembahasan, istilah Jepang, dan simulasi 45 soal.">
+<meta name="theme-color" content="#1d3b8b">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p id="peringatan" role="alert" hidden></p>
+<div id="layar"></div>
+<aside id="iklan" aria-label="Iklan"><span>Ruang iklan banner</span></aside>
+<footer>Aplikasi latihan mandiri, bukan aplikasi resmi penyelenggara ujian. Soal disusun dari buku materi resmi dan belum diperiksa pengajar kaigo.<br><a href="dasar-perawatan-lansia.html">Semua soal dan pembahasan</a> <a href="kebijakan-privasi.html">Kebijakan privasi</a></footer>
+<dialog id="d-lapor" aria-labelledby="lapor-judul">
+  <form id="f-lapor">
+    <h2 id="lapor-judul">Laporkan soal ini</h2>
+    <label for="lapor-isi">Apa yang salah?</label>
+    <textarea id="lapor-isi" rows="4" required maxlength="500"></textarea>
+    <p id="lapor-hasil" role="status"></p>
+    <div class="kaki"><button type="button" id="lapor-tutup" class="tepi">Tutup</button><button class="utama" id="lapor-kirim">Kirim laporan</button></div>
+  </form>
+</dialog>
+<script src="config.js"></script>
+<script src="soal.js"></script>
+<script src="logika.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

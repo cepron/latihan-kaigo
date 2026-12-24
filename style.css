@@ -1,0 +1,64 @@
+@font-face{font-family:Zen;src:url(fonts/zen-500.woff2) format("woff2");font-weight:400 500;font-display:swap}
+@font-face{font-family:Zen;src:url(fonts/zen-700.woff2) format("woff2");font-weight:600 700;font-display:swap}
+:root{color-scheme:light dark;--nila:light-dark(#1d3b8b,#16244d);--bg:light-dark(#fff,#0c1226);--ink:light-dark(#141a2e,#eef1fb);--redup:light-dark(#525a73,#a9b2cf);--garis:light-dark(#cfd6ea,#2c3860);--lembut:light-dark(#e9eefb,#18244a);--merah:light-dark(#d32f22,#ff7566);--diatas:light-dark(#fff,#2a0703)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 Zen,"Hiragino Maru Gothic ProN","Noto Sans JP",system-ui,sans-serif;overflow-x:clip;overflow-wrap:break-word}
+h1,h2,h3,p{margin:0}h1{font-size:20px;font-weight:700}h2{font-size:21px;line-height:1.3;font-weight:700}
+button,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--merah);outline-offset:2px}
+.lebar{max-width:720px;margin-inline:auto;padding-inline:18px}
+.kepala{background:var(--nila);color:#fff;padding-block:18px 30px}
+.pahlawan{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;margin:20px 0 24px}
+.maru{position:relative;width:132px;height:132px;display:grid;place-items:center;text-align:center}
+.maru svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);fill:none;stroke-linecap:round}
+.maru b{font-size:34px;line-height:1;display:block}.maru small{font-size:14px}
+.pahlawan p{margin-top:6px;color:#dbe3fb}
+.utama,.tepi{min-height:52px;padding:10px 20px;border-radius:26px;border:2px solid var(--merah);background:var(--merah);color:var(--diatas);font-weight:700;font-size:17px}
+.tepi{background:none;color:inherit;border-color:currentColor;font-size:16px}
+.kepala .utama{width:100%;min-height:58px;font-size:19px;border-color:light-dark(#d32f22,#ff7566)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.duo button:disabled{opacity:.5;cursor:default}
+.isi{padding-block:26px}
+.topik{display:grid;gap:0;margin-top:10px;border-top:1px solid var(--garis)}
+.topik button{display:grid;grid-template-columns:1fr auto;gap:2px 14px;text-align:left;background:none;border:0;border-bottom:1px solid var(--garis);padding:14px 0;min-height:64px}
+.topik b{font-weight:700}.topik small,.redup{color:var(--redup);font-size:14px}
+.topik i,.batang{grid-column:1/-1;height:7px;border-radius:4px;background:var(--lembut);overflow:hidden;margin-top:5px}
+.topik i u,.batang u{display:block;height:100%;background:var(--nila);border-radius:4px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) :is(.topik i u,.batang u){background:#7f9cff}}:root[data-theme=dark] :is(.topik i u,.batang u){background:#7f9cff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar .tepi{min-height:44px;padding:4px 16px;font-size:15px}
+#jam{font-variant-numeric:tabular-nums;font-size:20px;font-weight:700}
+.kepala.kecil{padding-block:12px 14px}.kepala .batang{background:#ffffff38;margin-top:12px}.kepala .batang u{background:#fff!important}
+.tanya{font-size:20px;line-height:1.45;font-weight:700;margin:6px 0 18px}
+.pilihan{display:grid;gap:10px}
+.pilihan button{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:center;text-align:left;min-height:58px;padding:11px 14px;border:2px solid var(--garis);border-radius:14px;background:none;position:relative}
+.pilihan span{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--lembut);font-weight:700}
+.pilihan [aria-pressed=true]{border-color:light-dark(#1d3b8b,#7f9cff);background:var(--lembut)}
+.pilihan .betul{border-color:var(--merah)}.pilihan .betul span{background:none;border:4px solid var(--merah);color:var(--merah)}
+.pilihan .keliru{border-style:dashed;border-color:var(--ink)}
+.pilihan button:disabled{cursor:default;color:inherit;opacity:1}
+.pilihan em{font-style:normal;font-weight:700;font-size:14px;display:block}
+.bahas{margin-top:22px;padding:18px;background:var(--lembut);border-radius:14px}
+.bahas h2{margin-bottom:6px}.bahas dl{margin:14px 0 0;display:grid;gap:6px}
+.bahas dl div{display:flex;flex-wrap:wrap;gap:0 10px}.bahas dt{font-weight:700}.bahas dd{margin:0}
+.sumber{margin-top:14px;font-size:14px;color:var(--redup)}
+.tautan{background:none;border:0;text-decoration:underline;text-underline-offset:3px;min-height:44px;padding:0;font-size:15px}
+.maju{display:flex;gap:10px;margin-top:22px}.maju .utama{flex:1}
+.angka{font-size:clamp(54px,17vw,84px);line-height:1;font-weight:700}
+.ulas{margin-top:12px;border-top:1px solid var(--garis)}
+details{border-bottom:1px solid var(--garis);padding:12px 0}summary{cursor:pointer;font-weight:700;min-height:30px}details p{margin-top:8px}
+#iklan{max-width:684px;margin:34px auto 20px;min-height:100px;display:grid;place-items:center;border:1.5px dashed var(--garis);color:var(--redup);font-size:14px}
+@media(max-width:720px){#iklan{margin-inline:18px}}
+#iklan:has(ins){border:0}#iklan ins{display:block;width:100%;height:100px}
+footer{max-width:720px;margin:auto;padding:0 18px 36px;color:var(--redup);font-size:14px}
+#peringatan{background:var(--merah);color:var(--diatas);padding:10px 18px}
+dialog{width:min(480px,calc(100% - 24px));border:0;border-radius:16px;padding:20px;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#000a}
+label{display:block;margin:12px 0 4px;font-weight:700}textarea{width:100%;font-size:16px;padding:10px;border:2px solid var(--garis);border-radius:10px;background:none}
+.kaki{display:flex;gap:10px;margin-top:14px}.kaki .utama{flex:1}
+@media(max-width:380px){.maru{width:108px;height:108px}.pahlawan{gap:14px}}
+/* Halaman topik dan kebijakan */
+.besar{font-size:clamp(28px,7vw,40px);line-height:1.12;margin-top:12px}.kepala a{color:#fff}
+.artikel h2{margin:30px 0 8px}.artikel section h2{font-size:18px}.artikel p{margin:10px 0}.artikel ol,.artikel ul{padding-left:26px;margin:8px 0}.artikel li{padding:3px 0}
+a{color:inherit;text-underline-offset:3px}footer a{display:inline-block;padding:10px 12px 10px 0}
+.ajak{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:26px;background:var(--merah);color:var(--diatas);font-weight:700;text-decoration:none}
